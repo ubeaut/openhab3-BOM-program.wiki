@@ -32,6 +32,10 @@ Hopefully you will end up with something like this:
 ![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/forecast3.png)
 ![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/forecast4.png)
 
+The widget looks like this:
+
+![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/widget.png)
+
 
 
 

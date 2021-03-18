@@ -32,9 +32,14 @@ Hopefully you will end up with something like this:
 ![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/forecast3.png)
 ![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/forecast4.png)
 
-The widget looks like this:
+The widget looks like this with the short text on right hand side:
 
 ![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/widget.png)
+
+This is the widget with the forecast temperatures on the right hand side. Not day 0 doesn't have a minimum as the day has started.
+
+![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/widget-temps.png)
+
 
 
 

@@ -20,7 +20,7 @@ The rule is in the files of the project.
 Edit the rule and replace the location code that is in the rule with you code you have found from the previous steps.
 Save the rule and run it. The item BOMdata should now have data in it.
 
-Run the get-icons.sh script. You only have to do this once.
+Run the get-icons.sh and this will download the icons from the BOM and rename the files that have dashes in them. The script is not pretty but you only need to run it once.
 
 Now you just have to add the parts you want to display on the overview page or other pages.
 There are examples in the files of the project.

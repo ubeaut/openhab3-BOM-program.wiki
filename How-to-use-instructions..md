@@ -27,6 +27,12 @@ There are examples in the files of the project.
 
 Hopefully you will end up with something like this:
 
+![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/forecast1.png)
+![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/forecast2.png)
+![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/forecast3.png)
+![](https://github.com/ubeaut/openhab3-BOM-program/blob/main/forecast4.png)
+
+
 
 
 

@@ -1,18 +1,17 @@
 Create an item of string type and call it BOMdata
 
+Take note of your GPS co-ordinates
+
 Go to this website to find your settings:
-https://weather.bom.gov.au
+https://api.weather.bom.gov.au/v1/locations?search=-27.4705,153.0260
 
-Below is an example for Brisbane.
-Search for your location. In the browser address bar you will see something like this:
+Below is an example for Brisbane city.
 
-https://weather.bom.gov.au/location/r7hgdpk-brisbane-city
-
-We want this bit of the URL: r7hgdpk 
+We want this bit of the URL: geohash:	"r7hgdpn"
 
 The json url for Brisbane that will be used in the rule is:
 
-https://api.weather.bom.gov.au/v1/locations/r7hgdpk/forecasts/daily
+https://api.weather.bom.gov.au/v1/locations/r7hgdpn/forecasts/daily
 
 Then create a rule to go and get the data in json format:
 You can run the rule whenever you want. Like twice a day?
